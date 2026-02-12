@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wc:*)",
+      "Bash(cargo check:*)",
+      "Bash(dir:*)",
+      "Bash(cargo doc:*)",
+      "WebFetch(domain:)"
+    ]
+  }
+}

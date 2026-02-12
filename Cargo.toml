@@ -1,0 +1,15 @@
+[package]
+name = "vrc-tools"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.33"
+cpal = "0.17"
+sherpa-rs = { version = "0.6", features = ["sys", "download-binaries"], default-features = false }
+rosc = "0.11"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+eyre = "0.6"
+tracing = "0.1"
+tracing-subscriber = "0.3"
